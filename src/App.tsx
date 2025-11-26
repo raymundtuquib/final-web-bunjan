@@ -3,7 +3,7 @@ import axios from "axios";
 import "./App.css";
 
 // Backend URL
-const API_URL = "https://final-backend-bunjan.onrender.com";
+const API_URL = "https://final-backend-bunjan-1.onrender.com/todos";
 
 interface Todo {
   id: number;
